@@ -1258,5 +1258,25 @@
       "language model": 8,
       "swe bench": 8
     }
+  },
+  {
+    "data": "2026-11-30",
+    "ranking": {
+      "large language": 14,
+      "real world": 14,
+      "reinforcement learning": 14,
+      "language model": 12,
+      "language models": 12,
+      "second order": 11,
+      "large language models": 9,
+      "state art": 9,
+      "vision language": 9,
+      "mathbb mathbb": 8,
+      "neural networks": 8,
+      "sparse attention": 8,
+      "foundation models": 7,
+      "github com": 7,
+      "https github": 7
+    }
   }
 ]
