@@ -1338,5 +1338,25 @@
       "large language": 7,
       "post fix": 7
     }
+  },
+  {
+    "data": "2026-12-06",
+    "ranking": {
+      "fine tuning": 14,
+      "vision language": 14,
+      "language model": 13,
+      "end end": 12,
+      "language models": 12,
+      "diffusion models": 9,
+      "forward pass": 9,
+      "language action": 8,
+      "percentage points": 8,
+      "representation learning": 8,
+      "state art": 8,
+      "vision language action": 8,
+      "action models": 7,
+      "large language": 7,
+      "post fix": 7
+    }
   }
 ]
