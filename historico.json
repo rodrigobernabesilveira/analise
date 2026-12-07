@@ -1358,5 +1358,25 @@
       "large language": 7,
       "post fix": 7
     }
+  },
+  {
+    "data": "2026-12-07",
+    "ranking": {
+      "fine tuning": 20,
+      "language model": 19,
+      "language models": 19,
+      "zero shot": 17,
+      "real world": 15,
+      "vision language": 14,
+      "world models": 13,
+      "time series": 12,
+      "github com": 11,
+      "https github": 11,
+      "https github com": 11,
+      "arc agi": 9,
+      "percentage points": 9,
+      "reinforcement learning": 9,
+      "training data": 9
+    }
   }
 ]
