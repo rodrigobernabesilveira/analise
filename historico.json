@@ -1378,5 +1378,25 @@
       "reinforcement learning": 9,
       "training data": 9
     }
+  },
+  {
+    "data": "2026-12-08",
+    "ranking": {
+      "multi agent": 13,
+      "language models": 12,
+      "language model": 11,
+      "fine tuning": 10,
+      "large language": 9,
+      "neural network": 9,
+      "bf bf": 8,
+      "common randomness": 7,
+      "flow matching": 7,
+      "large language model": 7,
+      "upper index": 7,
+      "collaborative intelligence": 6,
+      "diffusion models": 6,
+      "feed forward": 6,
+      "fine grained": 6
+    }
   }
 ]
