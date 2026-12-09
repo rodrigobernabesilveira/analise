@@ -1398,5 +1398,25 @@
       "feed forward": 6,
       "fine grained": 6
     }
+  },
+  {
+    "data": "2026-12-09",
+    "ranking": {
+      "language models": 16,
+      "language model": 14,
+      "real world": 14,
+      "large language": 11,
+      "vision language": 10,
+      "foundation models": 9,
+      "percentage points": 9,
+      "novel classes": 8,
+      "zero shot": 8,
+      "github com": 7,
+      "https github": 7,
+      "https github com": 7,
+      "machine learning": 7,
+      "neural networks": 7,
+      "noise schedule": 7
+    }
   }
 ]
