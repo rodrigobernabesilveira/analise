@@ -1438,5 +1438,25 @@
       "https github com": 7,
       "multi agent": 7
     }
+  },
+  {
+    "data": "2026-12-12",
+    "ranking": {
+      "language models": 16,
+      "language model": 14,
+      "large language": 11,
+      "mathcal mkern": 10,
+      "mathcal mkern 2mu": 10,
+      "mkern 2mu": 10,
+      "real time": 10,
+      "real world": 10,
+      "large language models": 9,
+      "video generation": 9,
+      "zero shot": 9,
+      "fine tuning": 8,
+      "reinforcement learning": 8,
+      "world model": 8,
+      "end end": 7
+    }
   }
 ]
