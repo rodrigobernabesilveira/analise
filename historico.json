@@ -1498,5 +1498,25 @@
       "world model": 8,
       "end end": 7
     }
+  },
+  {
+    "data": "2026-12-15",
+    "ranking": {
+      "reinforcement learning": 21,
+      "language models": 18,
+      "large language": 18,
+      "language model": 16,
+      "world model": 13,
+      "large language models": 12,
+      "llm agents": 10,
+      "models llms": 8,
+      "multi objective": 8,
+      "percentage points": 8,
+      "test time": 8,
+      "world models": 8,
+      "language models llms": 7,
+      "time series": 7,
+      "agent memory": 6
+    }
   }
 ]
