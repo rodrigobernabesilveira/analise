@@ -1522,21 +1522,21 @@
   {
     "data": "2026-12-16",
     "ranking": {
-      "language models": 29,
-      "large language": 18,
-      "language model": 17,
-      "large language models": 11,
-      "reinforcement learning": 11,
-      "flow matching": 10,
-      "percentage points": 9,
-      "synthetic data": 9,
-      "fine tuning": 8,
-      "lower bound": 8,
-      "representation learning": 8,
-      "state art": 8,
-      "large language model": 7,
-      "zero shot": 7,
-      "aiedtech tools": 6
+      "language models": 20,
+      "language model": 14,
+      "machine learning": 13,
+      "large language": 11,
+      "neural networks": 10,
+      "real world": 10,
+      "reinforcement learning": 10,
+      "vision language": 10,
+      "adelic cycles": 9,
+      "llm agents": 8,
+      "spatial temporal": 8,
+      "task specific": 8,
+      "vision language models": 8,
+      "data analytics": 7,
+      "fine tuning": 7
     }
   }
 ]
