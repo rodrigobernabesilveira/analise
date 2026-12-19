@@ -1578,5 +1578,25 @@
       "large language model": 7,
       "long horizon": 7
     }
+  },
+  {
+    "data": "2026-12-19",
+    "ranking": {
+      "language models": 17,
+      "language model": 15,
+      "reinforcement learning": 13,
+      "closed loop": 12,
+      "large language": 12,
+      "fine tuning": 11,
+      "training data": 11,
+      "world models": 11,
+      "world model": 9,
+      "foundation models": 8,
+      "safety critical": 8,
+      "breast mri": 7,
+      "fine tuned": 7,
+      "large language model": 7,
+      "long horizon": 7
+    }
   }
 ]
