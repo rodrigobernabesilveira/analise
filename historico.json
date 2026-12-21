@@ -1618,5 +1618,25 @@
       "large language model": 7,
       "long horizon": 7
     }
+  },
+  {
+    "data": "2026-12-21",
+    "ranking": {
+      "language models": 22,
+      "language model": 18,
+      "large language": 18,
+      "large language models": 11,
+      "real world": 11,
+      "anomaly detection": 8,
+      "vision language": 8,
+      "large language model": 7,
+      "world models": 7,
+      "caltree lr": 6,
+      "convection permitting": 6,
+      "dimensionality reduction": 6,
+      "llm based": 6,
+      "machine learning": 6,
+      "multi view": 6
+    }
   }
 ]
