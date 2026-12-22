@@ -1638,5 +1638,25 @@
       "machine learning": 6,
       "multi view": 6
     }
+  },
+  {
+    "data": "2026-12-22",
+    "ranking": {
+      "language models": 23,
+      "large language": 16,
+      "large language models": 13,
+      "percentage points": 13,
+      "world model": 11,
+      "reinforcement learning": 10,
+      "fine tuning": 8,
+      "real world": 8,
+      "base model": 7,
+      "end end": 7,
+      "language model": 7,
+      "language models llms": 7,
+      "large scale": 7,
+      "machine learning": 7,
+      "models llms": 7
+    }
   }
 ]
