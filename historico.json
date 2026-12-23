@@ -1658,5 +1658,25 @@
       "machine learning": 7,
       "models llms": 7
     }
+  },
+  {
+    "data": "2026-12-23",
+    "ranking": {
+      "language models": 17,
+      "fine tuning": 13,
+      "language model": 12,
+      "large language": 11,
+      "world model": 11,
+      "primal dual": 10,
+      "available https": 9,
+      "vision language": 9,
+      "neural networks": 8,
+      "available https github": 7,
+      "github com": 7,
+      "https github": 7,
+      "https github com": 7,
+      "large language models": 7,
+      "llm based": 7
+    }
   }
 ]
