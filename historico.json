@@ -1678,5 +1678,25 @@
       "large language models": 7,
       "llm based": 7
     }
+  },
+  {
+    "data": "2026-12-24",
+    "ranking": {
+      "language models": 17,
+      "reinforcement learning": 14,
+      "fine tuning": 13,
+      "large scale": 12,
+      "language model": 11,
+      "zero shot": 9,
+      "foundation models": 8,
+      "large language": 8,
+      "machine learning": 8,
+      "percentage points": 8,
+      "gradient descent": 7,
+      "neural network": 7,
+      "agent venus": 6,
+      "arc agi": 6,
+      "batch size": 6
+    }
   }
 ]
