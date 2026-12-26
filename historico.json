@@ -1718,5 +1718,25 @@
       "world models": 9,
       "fine tuning": 8
     }
+  },
+  {
+    "data": "2026-12-26",
+    "ranking": {
+      "large language": 20,
+      "language models": 19,
+      "large language models": 12,
+      "percentage points": 12,
+      "zero shot": 12,
+      "language model": 11,
+      "github com": 10,
+      "https github": 10,
+      "https github com": 10,
+      "reinforcement learning": 10,
+      "mathrm gl": 9,
+      "real world": 9,
+      "world model": 9,
+      "world models": 9,
+      "fine tuning": 8
+    }
   }
 ]
