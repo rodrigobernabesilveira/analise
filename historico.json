@@ -1778,5 +1778,25 @@
       "world models": 9,
       "fine tuning": 8
     }
+  },
+  {
+    "data": "2026-12-29",
+    "ranking": {
+      "language model": 18,
+      "language models": 17,
+      "open weight": 14,
+      "fine tuning": 11,
+      "neural network": 11,
+      "reinforcement learning": 11,
+      "large language": 10,
+      "training data": 9,
+      "large language models": 8,
+      "code review": 7,
+      "odd prime": 7,
+      "open source": 7,
+      "open weight models": 7,
+      "real world": 7,
+      "weight models": 7
+    }
   }
 ]
