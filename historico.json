@@ -1798,5 +1798,25 @@
       "real world": 7,
       "weight models": 7
     }
+  },
+  {
+    "data": "2026-12-30",
+    "ranking": {
+      "language models": 31,
+      "large language": 16,
+      "percentage points": 16,
+      "vision language": 15,
+      "large language models": 14,
+      "language models llms": 9,
+      "long horizon": 9,
+      "models llms": 9,
+      "reinforcement learning": 9,
+      "time series": 9,
+      "ai safety": 8,
+      "fine tuning": 8,
+      "zero shot": 8,
+      "end end": 7,
+      "foundation models": 7
+    }
   }
 ]
