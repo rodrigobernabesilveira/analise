@@ -1818,5 +1818,25 @@
       "end end": 7,
       "foundation models": 7
     }
+  },
+  {
+    "data": "2026-12-31",
+    "ranking": {
+      "language models": 17,
+      "language model": 14,
+      "fine tuning": 12,
+      "large language": 10,
+      "percentage points": 9,
+      "reinforcement learning": 9,
+      "machine learning": 8,
+      "sl pairs": 8,
+      "end end": 7,
+      "large language models": 7,
+      "mathrm mathbb": 6,
+      "neural network": 6,
+      "real world": 6,
+      "ai agents": 5,
+      "city mesh3r": 5
+    }
   }
 ]
